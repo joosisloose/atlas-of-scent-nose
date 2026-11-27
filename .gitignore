@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+__pycache__/
+*.pyc
+# Personal working copies of recordings; publish through data/ only.
+my-recordings/

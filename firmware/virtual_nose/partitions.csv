@@ -1,0 +1,6 @@
+# Virtual Nose partition table (8 MB flash). Arduino IDE uses this file
+# instead of the Tools > Partition Scheme menu while it is in the sketch folder.
+# Name,   Type, SubType, Offset,   Size
+nvs,      data, nvs,     0x9000,   0x5000
+factory,  app,  factory, 0x10000,  0x200000
+spiffs,   data, spiffs,  0x210000, 0x5F0000

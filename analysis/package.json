@@ -1,0 +1,16 @@
+{
+  "name": "@atlas-of-scent/nose-analysis",
+  "version": "0.1.0",
+  "description": "Parse, fingerprint and match Virtual Nose (BME690) recordings.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3",
+    "vitest": "2.1.8"
+  }
+}
