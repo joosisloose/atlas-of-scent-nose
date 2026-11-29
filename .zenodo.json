@@ -1,0 +1,13 @@
+{
+  "title": "Atlas of Scent Digital Nose: open hardware, firmware, analysis code and dataset",
+  "upload_type": "dataset",
+  "description": "An open, low-cost electronic nose built from two Bosch BME690 metal-oxide gas sensors, with the firmware, the analysis library, and a dataset of recordings with the notes taken at the time. Code is MIT-licensed; documentation and data are CC BY 4.0.",
+  "creators": [
+    { "name": "Joos, Stephen", "affiliation": "Atlas of Scent" }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["electronic nose", "e-nose", "olfaction", "metal-oxide gas sensor", "BME690", "open hardware", "open data"],
+  "related_identifiers": [
+    { "identifier": "https://www.atlasofscent.com/digital-nose", "relation": "isDocumentedBy", "resource_type": "publication-other" }
+  ]
+}

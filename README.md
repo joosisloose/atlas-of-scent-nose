@@ -47,6 +47,34 @@ node, record with it, and compare their recordings with ours.
    }
    ```
 
+## Taking a snapshot
+
+The nose measures *change*, so every recording needs a clean-air baseline from
+the same node. Start the node at least 5 minutes before the part you care
+about; the analysis ignores the first 2 minutes.
+
+**A place** (a room, a shop, a street corner, a garage)
+
+1. Record a clean-air reference first: 15–20 minutes outdoors or in a neutral
+   room, with the same node.
+2. At the place, switch the node on and let it warm up for 5 minutes.
+3. Set it at about head height, away from doors and vents, with the fan running.
+4. Record for at least 10 minutes. Note what you smell, and the time of
+   anything that changes: a door opening, an oven, a car starting.
+
+**An object** (coffee beans, an apple, an old bottle of fragrance)
+
+1. Unplug the fan and seal the sensor box, vents down, over a ~50 mm hole in
+   the lid of a clean, empty jar.
+2. Record 5 minutes of the empty jar: that's the baseline.
+3. Put the object in, close the jar, and record for 10 more minutes.
+4. Air the jar out before the next sample, so one smell doesn't linger into
+   the next.
+
+Then copy the recording off over USB (Quick start, step 4) and keep your notes
+with it. [hardware/BUILD.md](hardware/BUILD.md#recording) has the details on
+storage and copying.
+
 ## How the analysis works
 
 - Each sensor steps its heater through 10 temperatures every ~11 seconds (a
@@ -84,6 +112,18 @@ node, record with it, and compare their recordings with ours.
   [CC BY 4.0](LICENSE-CC-BY-4.0.md). Credit "Atlas of Scent — Virtual Nose" with
   a link to this repository.
 - **Third-party parts** keep their own licences: see [NOTICE.md](NOTICE.md).
+
+## How to cite
+
+Each GitHub release is archived on [Zenodo](https://zenodo.org) with a
+permanent DOI. Cite the release you used:
+
+> Joos, S. (2026). *Atlas of Scent Digital Nose: open hardware, firmware,
+> analysis code and dataset* (Version 0.4.0) [Data set]. Zenodo.
+> https://doi.org/10.5281/zenodo.XXXXXXX
+
+GitHub's "Cite this repository" button gives the same citation in APA and
+BibTeX, from [`CITATION.cff`](CITATION.cff).
 
 ## Credits
 
